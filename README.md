@@ -1,2 +1,2 @@
-# assaigment-for-javascript
-javascript
+# assaigments-for-DataStructure
+DataStructure
